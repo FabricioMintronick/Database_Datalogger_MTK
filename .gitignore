@@ -1,0 +1,28 @@
+# Secrets / env
+
+*.env
+mongodb.env
+
+# Docker volumes / DB data
+
+mongo-volume/
+redis-data/
+data/
+db/
+
+# Archives / large binaries
+
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+
+# Logs
+
+*.log
+
+# OS / editor
+
+.DS_Store
+.vscode/
